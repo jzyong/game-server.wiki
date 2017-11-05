@@ -2,4 +2,4 @@
 每个以scripts名字结尾的目录都为相应项目的脚本文件。  
 
 
-![服务器架构图](https://github.com/jzyong/game-server/master/game-config/src/main/resources/image/server-architecture.jpg)
+![服务器架构图](https://github.com/jzyong/game-server/game-config/src/main/resources/image/server-architecture.jpg)
