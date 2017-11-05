@@ -1,6 +1,6 @@
 ## 项目介绍
 
-* [相关技术](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
+* [相关技术](https://github.com/jzyong/game-server/wiki/%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF)
 * [架构原理简介](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
 
 ## 公共模块
