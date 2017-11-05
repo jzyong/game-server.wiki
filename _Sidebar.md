@@ -5,17 +5,17 @@
 
 ## 公共模块
 
-* [game-engine](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-    * [Java脚本](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
+* [核心包 game-engine](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+    * [Java脚本](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
     * [线程模型](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
-* [game-model](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
+* [公共代码 game-model](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
 
 ## 服务器模块
 
-* [注册中心game-cluster](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
-* [网关服game-gate](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
-* [大厅服game-hall](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
-* [捕鱼游戏服game-bydr](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
+* [注册中心 game-cluster](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [网关服 game-gate](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [大厅服 game-hall](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [捕鱼游戏服 game-bydr](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
 
 
 
