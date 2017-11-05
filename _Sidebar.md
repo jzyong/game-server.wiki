@@ -1,7 +1,7 @@
 ## 项目介绍
 
-* [架构原理简介](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [相关技术](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [架构原理简介](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
 
 ## 公共模块
 
