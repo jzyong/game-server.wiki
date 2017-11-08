@@ -18,4 +18,6 @@
 * [捕鱼游戏服 game-bydr](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
 
 
-
+## 其他
+* [工具 game-tool](https://github.com/jzyong/game-server/wiki/%E5%B7%A5%E5%85%B7%E9%A1%B9%E7%9B%AE-game-tool)
+* [游戏插件 game-maven-plugin](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
