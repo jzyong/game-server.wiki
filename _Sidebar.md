@@ -7,7 +7,7 @@
 ## 组件模块
 
 * [核心包 game-engine](https://github.com/jzyong/game-server/wiki/%E6%A0%B8%E5%BF%83%E5%8C%85-game-engine)
-    * [通信协议](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+    * [通信协议](https://github.com/jzyong/game-server/wiki/%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE)
     * [Java脚本](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
     * [线程模型](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
 * [公共代码 game-model](https://github.com/jzyong/game-server/wiki/%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86%E7%AE%80%E4%BB%8B)
