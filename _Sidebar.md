@@ -10,7 +10,7 @@
     * [通信协议](https://github.com/jzyong/game-server/wiki/%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE)
     * [Java脚本](https://github.com/jzyong/game-server/wiki/java%E8%84%9A%E6%9C%AC)
     * [线程模型](https://github.com/jzyong/game-server/wiki/%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B)
-* [公共代码 game-model](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [公共代码 game-model](https://github.com/jzyong/game-server/wiki/%E5%85%AC%E5%85%B1%E4%BB%A3%E7%A0%81-game-model)
 * [游戏AI game-AI](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
     * [navmesh寻路](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
     * [行为树](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
