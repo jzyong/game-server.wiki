@@ -18,7 +18,7 @@
 * [通信消息 game-message](https://github.com/jzyong/game-server/wiki/%E9%80%9A%E4%BF%A1%E6%B6%88%E6%81%AF-game-message)
 * [工具 game-tool](https://github.com/jzyong/game-server/wiki/%E5%B7%A5%E5%85%B7%E9%A1%B9%E7%9B%AE-game-tool)
      * [Excel导表工具](https://github.com/jzyong/game-server/wiki/%E5%AF%BC%E8%A1%A8%E5%B7%A5%E5%85%B7)
-* [游戏插件 game-maven-plugin](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [游戏插件 game-maven-plugin](https://github.com/jzyong/game-server/wiki/%E6%B8%B8%E6%88%8F%E6%8F%92%E4%BB%B6-game-maven-plugin)
 
 ## 通用服务器
 
