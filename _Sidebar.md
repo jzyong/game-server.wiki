@@ -14,7 +14,7 @@
 * [游戏AI game-AI](https://github.com/jzyong/game-server/wiki/%E6%B8%B8%E6%88%8FAI-game-AI)
     * [navmesh寻路](https://github.com/jzyong/game-server/wiki/navmesh%E5%AF%BB%E8%B7%AF)
     * [行为树](https://github.com/jzyong/game-server/wiki/%E8%A1%8C%E4%B8%BA%E6%A0%91)
-* [游戏配置 game-config](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
+* [游戏配置 game-config](https://github.com/jzyong/game-server/wiki/%E6%B8%B8%E6%88%8F%E9%85%8D%E7%BD%AE-game-config)
 * [通信消息 game-message](https://github.com/jzyong/game-server/wiki/%E6%95%AC%E8%AF%B7%E6%9C%9F%E5%BE%85)
 * [工具 game-tool](https://github.com/jzyong/game-server/wiki/%E5%B7%A5%E5%85%B7%E9%A1%B9%E7%9B%AE-game-tool)
      * [Excel导表工具](https://github.com/jzyong/game-server/wiki/%E5%AF%BC%E8%A1%A8%E5%B7%A5%E5%85%B7)
