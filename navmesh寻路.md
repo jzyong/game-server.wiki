@@ -21,6 +21,8 @@
 3. 使用A*算法找出起点到目标点所经过的多边形列表
 4. 使用漏斗算法找出顶点坐标
 
+unity寻路网格导出脚本[PolygonNavMeshWindow](https://github.com/jzyong/game-server/blob/master/game-ai/src/test/resources/navmesh/PolygonNavMeshWindow.cs)
+
 ## 三角形寻路
 三角形寻路参考`TriangleNavMesh` 原理同多边形
 ## 顶点寻路
