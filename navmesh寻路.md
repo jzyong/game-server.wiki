@@ -25,8 +25,7 @@ unity寻路网格导出脚本[PolygonNavMeshWindow](https://github.com/jzyong/ga
 
 ## 三角形寻路
 三角形寻路参考`TriangleNavMesh` 原理同多边形
-## 顶点寻路
-顶点寻路参考`NodeNavMesh` 直接A*搜索顶点坐标
+
 
 ## 总结
 1. 多边形寻路和三角形寻路由于原理相同，性能消耗差不多，由于多边形合并了三角形，速度稍微快一些；顶点寻路相比于多边形寻路慢了5~40倍
