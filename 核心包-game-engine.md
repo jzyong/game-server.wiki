@@ -1,7 +1,7 @@
 游戏核心jar包game-engine为框架的基本组件，主要封装了一下功能：
-* cache 内存缓存对象
 * handler TCP、HTTP消息接收处理handler封装
 * mail 电子邮件发送
+* math 游戏数学计算
 * mina TCP、UDP、HTTP、WebSocket等通信封装
 * mongo mongodb数据库操作接口
 * mq ActiveMQ消息收发封装
